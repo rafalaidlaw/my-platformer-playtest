@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-28T21:15:47.885Z",
+  "updated": "2026-11-28T21:56:00.291Z",
   "games": [
+    {
+      "slug": "ghosts-of-faces",
+      "title": "Ghosts of Faces",
+      "build": "rom-385f65f",
+      "time": "2026-11-28T21:56:00.291Z",
+      "note": "Note fades line by line at the top, faces ride up and go quickly, At dusk in the bulb's yellow, new chapter one card",
+      "path": "games/ghosts-of-faces/",
+      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
+      "source": "Ghosts of Faces.gbsproj"
+    },
     {
       "slug": "kota-chomp-dx",
       "title": "Kota Chomp DX",
@@ -10,16 +20,6 @@
       "path": "games/kota-chomp-dx/",
       "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
       "source": "web export kcdxweb2"
-    },
-    {
-      "slug": "ghosts-of-faces",
-      "title": "Ghosts of Faces",
-      "build": "rom-ba6def4",
-      "time": "2026-11-28T21:05:56.225Z",
-      "note": "The pan goes down over the ice of Rafa's picture, the faces in it, no sprites over it",
-      "path": "games/ghosts-of-faces/",
-      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
-      "source": "Ghosts of Faces.gbsproj"
     },
     {
       "slug": "my-platformer",
