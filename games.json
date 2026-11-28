@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-28T18:33:13.148Z",
+  "updated": "2026-11-28T18:51:45.441Z",
   "games": [
+    {
+      "slug": "ghosts-of-faces",
+      "title": "Ghosts of Faces",
+      "build": "rom-2455ee8",
+      "time": "2026-11-28T18:51:45.441Z",
+      "note": "No chapter 2 card (cards renumbered); walk off the platform into the tunnel without A",
+      "path": "games/ghosts-of-faces/",
+      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
+      "source": "Ghosts of Faces.gbsproj"
+    },
     {
       "slug": "kota-chomp-dx",
       "title": "Kota Chomp DX",
@@ -10,16 +20,6 @@
       "path": "games/kota-chomp-dx/",
       "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
       "source": "web export kcweb-out"
-    },
-    {
-      "slug": "ghosts-of-faces",
-      "title": "Ghosts of Faces",
-      "build": "rom-9a4b6d0",
-      "time": "2026-11-28T18:00:20.695Z",
-      "note": "Chapter 1's card: Rafa's picture of the viaduct at dusk",
-      "path": "games/ghosts-of-faces/",
-      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
-      "source": "Ghosts of Faces.gbsproj"
     },
     {
       "slug": "my-platformer",
