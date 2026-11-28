@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T20:33:30.844Z",
+  "updated": "2026-11-28T21:05:56.225Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-2235dd9",
-      "time": "2026-11-28T20:33:30.844Z",
-      "note": "The note's words fade in faster: each sentence as it comes on, white in about a second",
+      "build": "rom-ba6def4",
+      "time": "2026-11-28T21:05:56.225Z",
+      "note": "The pan goes down over the ice of Rafa's picture, the faces in it, no sprites over it",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
