@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-28T20:27:49.122Z",
+  "updated": "2026-11-28T20:33:30.844Z",
   "games": [
+    {
+      "slug": "ghosts-of-faces",
+      "title": "Ghosts of Faces",
+      "build": "rom-2235dd9",
+      "time": "2026-11-28T20:33:30.844Z",
+      "note": "The note's words fade in faster: each sentence as it comes on, white in about a second",
+      "path": "games/ghosts-of-faces/",
+      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
+      "source": "Ghosts of Faces.gbsproj"
+    },
     {
       "slug": "kota-chomp-dx",
       "title": "Kota Chomp DX",
@@ -10,16 +20,6 @@
       "path": "games/kota-chomp-dx/",
       "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
       "source": "web export kcdxweb"
-    },
-    {
-      "slug": "ghosts-of-faces",
-      "title": "Ghosts of Faces",
-      "build": "rom-d2f9a10",
-      "time": "2026-11-28T19:58:54.914Z",
-      "note": "Five chapters, a card where the story turns: bridge, subway and his face across the tracks are Chapter One; Moscow is Chapter Two",
-      "path": "games/ghosts-of-faces/",
-      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
-      "source": "Ghosts of Faces.gbsproj"
     },
     {
       "slug": "my-platformer",
