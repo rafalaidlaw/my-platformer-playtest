@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T21:56:00.291Z",
+  "updated": "2026-11-28T22:24:20.042Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-385f65f",
-      "time": "2026-11-28T21:56:00.291Z",
-      "note": "Note fades line by line at the top, faces ride up and go quickly, At dusk in the bulb's yellow, new chapter one card",
+      "build": "rom-3291382",
+      "time": "2026-11-28T22:24:20.042Z",
+      "note": "After the lamppost: his face from behind first, then his height",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
