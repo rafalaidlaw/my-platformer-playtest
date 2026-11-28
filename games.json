@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-28T21:05:56.225Z",
+  "updated": "2026-11-28T21:15:47.885Z",
   "games": [
+    {
+      "slug": "kota-chomp-dx",
+      "title": "Kota Chomp DX",
+      "build": "fly-pose-1128",
+      "time": "2026-11-28T21:15:47.885Z",
+      "note": "Flying head holds one stride (wiring; needs the open-mouth frames redrawn to show legs)",
+      "path": "games/kota-chomp-dx/",
+      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
+      "source": "web export kcdxweb2"
+    },
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
@@ -10,16 +20,6 @@
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
-    },
-    {
-      "slug": "kota-chomp-dx",
-      "title": "Kota Chomp DX",
-      "build": "neck-1128d",
-      "time": "2026-11-28T20:27:49.122Z",
-      "note": "Vertical-to-horizontal turns: the bar at the end of the turn's slide is gone",
-      "path": "games/kota-chomp-dx/",
-      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
-      "source": "web export kcdxweb"
     },
     {
       "slug": "my-platformer",
