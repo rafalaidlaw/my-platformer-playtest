@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T22:24:20.042Z",
+  "updated": "2026-11-28T22:52:50.962Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-3291382",
-      "time": "2026-11-28T22:24:20.042Z",
-      "note": "After the lamppost: his face from behind first, then his height",
+      "build": "rom-e25c925",
+      "time": "2026-11-28T22:52:50.962Z",
+      "note": "The bridge's train comes in and crosses behind the trusses into the tunnel; card reads My Future Self",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
