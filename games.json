@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T12:33:48.540Z",
+  "updated": "2026-11-29T12:45:49.071Z",
   "games": [
+    {
+      "slug": "kotachomp-dx",
+      "title": "kotachomp-dx",
+      "build": "d7063a0-dirty",
+      "time": "2026-11-29T12:45:49.071Z",
+      "note": "a sound effect is not panned by the music: Kota's voice and hop stay centred under the evolve song",
+      "path": "games/kotachomp-dx/",
+      "rom": "games/kotachomp-dx/rom/kotachomp.gb",
+      "source": "kotachomp-dx.gbsproj"
+    },
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
