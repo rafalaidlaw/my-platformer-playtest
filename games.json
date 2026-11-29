@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T03:07:35.840Z",
+  "updated": "2026-11-29T10:27:40.943Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-4235352",
-      "time": "2026-11-29T03:07:35.840Z",
-      "note": "Character sprites patched: no holes inside the figures (the future self's coat, the protagonist's collar, Mother, the boy)",
+      "build": "rom-ebad08a",
+      "time": "2026-11-29T10:27:40.943Z",
+      "note": "Opening music: Rafa's Protoman (dub) from Kota Chomp",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
