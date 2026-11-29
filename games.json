@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T22:52:50.962Z",
+  "updated": "2026-11-29T02:07:38.333Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-e25c925",
-      "time": "2026-11-28T22:52:50.962Z",
-      "note": "The bridge's train comes in and crosses behind the trusses into the tunnel; card reads My Future Self",
+      "build": "rom-0104d80",
+      "time": "2026-11-29T02:07:38.333Z",
+      "note": "The bridge's subway is a long train: a cab sprite at each end, the cars between in the deck's own tiles, windows streaming east",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
