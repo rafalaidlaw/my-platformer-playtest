@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T12:49:24.079Z",
+  "updated": "2026-11-29T15:00:02.419Z",
   "games": [
+    {
+      "slug": "ghosts-of-faces",
+      "title": "Ghosts of Faces",
+      "build": "rom-bc44a12",
+      "time": "2026-11-29T15:00:02.419Z",
+      "note": "Opening music: Protoman's first 64 rows loop from the caution until the title's press; the rest comes in at the end of that pass",
+      "path": "games/ghosts-of-faces/",
+      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
+      "source": "Ghosts of Faces.gbsproj"
+    },
     {
       "slug": "kota-chomp-dx",
       "title": "Kota Chomp DX",
@@ -20,16 +30,6 @@
       "path": "games/kotachomp-dx/",
       "rom": "games/kotachomp-dx/rom/kotachomp.gb",
       "source": "kotachomp-dx.gbsproj"
-    },
-    {
-      "slug": "ghosts-of-faces",
-      "title": "Ghosts of Faces",
-      "build": "rom-19be46e",
-      "time": "2026-11-29T12:33:48.540Z",
-      "note": "Opening music: Protoman's first bar loops from the caution until Start; the rest plays on through chapter 1 until the subway",
-      "path": "games/ghosts-of-faces/",
-      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
-      "source": "Ghosts of Faces.gbsproj"
     },
     {
       "slug": "my-platformer",
