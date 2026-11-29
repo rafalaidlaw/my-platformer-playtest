@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T12:45:49.071Z",
+  "updated": "2026-11-29T12:49:24.079Z",
   "games": [
+    {
+      "slug": "kota-chomp-dx",
+      "title": "Kota Chomp DX",
+      "build": "sfx-pan-1129",
+      "time": "2026-11-29T12:49:24.079Z",
+      "note": "A sound effect is not panned by the music: Kota's voice and hop stay centred under the evolve song's stereo arpeggiator",
+      "path": "games/kota-chomp-dx/",
+      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
+      "source": "kotachomp-dx.gbsproj"
+    },
     {
       "slug": "kotachomp-dx",
       "title": "kotachomp-dx",
@@ -20,16 +30,6 @@
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
-    },
-    {
-      "slug": "kota-chomp-dx",
-      "title": "Kota Chomp DX",
-      "build": "fly-pose-1128",
-      "time": "2026-11-28T21:15:47.885Z",
-      "note": "Flying head holds one stride (wiring; needs the open-mouth frames redrawn to show legs)",
-      "path": "games/kota-chomp-dx/",
-      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
-      "source": "web export kcdxweb2"
     },
     {
       "slug": "my-platformer",
