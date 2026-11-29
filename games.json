@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T20:08:23.038Z",
+  "updated": "2026-11-29T20:36:48.533Z",
   "games": [
+    {
+      "slug": "ghosts-of-faces",
+      "title": "Ghosts of Faces",
+      "build": "rom-b8e5692",
+      "time": "2026-11-29T20:36:48.533Z",
+      "note": "The caution is silent, the loop starts at the title; Protoman's third step loops at the lamppost until A",
+      "path": "games/ghosts-of-faces/",
+      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
+      "source": "Ghosts of Faces.gbsproj"
+    },
     {
       "slug": "kota-chomp-dx",
       "title": "Kota Chomp DX",
@@ -10,16 +20,6 @@
       "path": "games/kota-chomp-dx/",
       "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
       "source": "kotachomp-dx.gbsproj"
-    },
-    {
-      "slug": "ghosts-of-faces",
-      "title": "Ghosts of Faces",
-      "build": "rom-c976c7b",
-      "time": "2026-11-29T19:31:56.790Z",
-      "note": "The subway's hall is Rafa's picture; the subway plays Home Honey (Wu-Tang loop)",
-      "path": "games/ghosts-of-faces/",
-      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
-      "source": "Ghosts of Faces.gbsproj"
     },
     {
       "slug": "kotachomp-dx",
