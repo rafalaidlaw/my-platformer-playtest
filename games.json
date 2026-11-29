@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T18:23:25.807Z",
+  "updated": "2026-11-29T19:31:56.790Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-7db24dd",
-      "time": "2026-11-29T18:23:25.807Z",
-      "note": "Moscow plays Fathers and Sons (dub), the winter commute plays Joy (dub); the opening loops Protoman's first 64 rows",
+      "build": "rom-c976c7b",
+      "time": "2026-11-29T19:31:56.790Z",
+      "note": "The subway's hall is Rafa's picture; the subway plays Home Honey (Wu-Tang loop)",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
