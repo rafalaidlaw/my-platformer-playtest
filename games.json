@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T22:47:15.545Z",
+  "updated": "2026-11-29T23:35:29.729Z",
   "games": [
+    {
+      "slug": "ghosts-of-faces",
+      "title": "Ghosts of Faces",
+      "build": "rom-3b9af55",
+      "time": "2026-11-29T23:35:29.729Z",
+      "note": "Protoman: pattern 3 (the title loop counted as 1) loops at the lamppost until A",
+      "path": "games/ghosts-of-faces/",
+      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
+      "source": "Ghosts of Faces.gbsproj"
+    },
     {
       "slug": "kota-chomp-dx",
       "title": "Kota Chomp DX",
@@ -10,16 +20,6 @@
       "path": "games/kota-chomp-dx/",
       "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
       "source": "kotachomp-dx.gbsproj"
-    },
-    {
-      "slug": "ghosts-of-faces",
-      "title": "Ghosts of Faces",
-      "build": "rom-7248700",
-      "time": "2026-11-29T21:19:03.076Z",
-      "note": "Chapter 3's close-ups come by themselves the first time; Home Honey's first three steps have a rounder kick",
-      "path": "games/ghosts-of-faces/",
-      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
-      "source": "Ghosts of Faces.gbsproj"
     },
     {
       "slug": "kotachomp-dx",
