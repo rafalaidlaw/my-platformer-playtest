@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T15:00:02.419Z",
+  "updated": "2026-11-29T15:39:28.046Z",
   "games": [
+    {
+      "slug": "kota-chomp-dx",
+      "title": "Kota Chomp DX",
+      "build": "hover-1129",
+      "time": "2026-11-29T15:39:28.046Z",
+      "note": "The hover is on the jump button now: hold it and Kota keeps going at the top of his arc, let go and he comes down the jump's own descending art",
+      "path": "games/kota-chomp-dx/",
+      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
+      "source": "kotachomp-dx.gbsproj"
+    },
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
@@ -10,16 +20,6 @@
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
-    },
-    {
-      "slug": "kota-chomp-dx",
-      "title": "Kota Chomp DX",
-      "build": "sfx-pan-1129",
-      "time": "2026-11-29T12:49:24.079Z",
-      "note": "A sound effect is not panned by the music: Kota's voice and hop stay centred under the evolve song's stereo arpeggiator",
-      "path": "games/kota-chomp-dx/",
-      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
-      "source": "kotachomp-dx.gbsproj"
     },
     {
       "slug": "kotachomp-dx",
