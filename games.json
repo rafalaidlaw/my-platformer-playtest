@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T15:39:28.046Z",
+  "updated": "2026-11-29T18:23:25.807Z",
   "games": [
+    {
+      "slug": "ghosts-of-faces",
+      "title": "Ghosts of Faces",
+      "build": "rom-7db24dd",
+      "time": "2026-11-29T18:23:25.807Z",
+      "note": "Moscow plays Fathers and Sons (dub), the winter commute plays Joy (dub); the opening loops Protoman's first 64 rows",
+      "path": "games/ghosts-of-faces/",
+      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
+      "source": "Ghosts of Faces.gbsproj"
+    },
     {
       "slug": "kota-chomp-dx",
       "title": "Kota Chomp DX",
@@ -10,16 +20,6 @@
       "path": "games/kota-chomp-dx/",
       "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
       "source": "kotachomp-dx.gbsproj"
-    },
-    {
-      "slug": "ghosts-of-faces",
-      "title": "Ghosts of Faces",
-      "build": "rom-bc44a12",
-      "time": "2026-11-29T15:00:02.419Z",
-      "note": "Opening music: Protoman's first 64 rows loop from the caution until the title's press; the rest comes in at the end of that pass",
-      "path": "games/ghosts-of-faces/",
-      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
-      "source": "Ghosts of Faces.gbsproj"
     },
     {
       "slug": "kotachomp-dx",
