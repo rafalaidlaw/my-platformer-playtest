@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T21:19:03.076Z",
+  "updated": "2026-11-29T22:47:15.545Z",
   "games": [
+    {
+      "slug": "kota-chomp-dx",
+      "title": "Kota Chomp DX",
+      "build": "hover-1129d",
+      "time": "2026-11-29T22:47:15.545Z",
+      "note": "Floating up or down now shows it: the body steps aside with its shadow, the way the vertical jump already draws its arc, and the head and tail move across with it",
+      "path": "games/kota-chomp-dx/",
+      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
+      "source": "kotachomp-dx.gbsproj"
+    },
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
@@ -10,16 +20,6 @@
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
-    },
-    {
-      "slug": "kota-chomp-dx",
-      "title": "Kota Chomp DX",
-      "build": "hover-1129c",
-      "time": "2026-11-29T20:52:10.337Z",
-      "note": "No black pixels in the floating body, and no ramp laid in front of the tail: once the tail is up the arc the body runs flat to it",
-      "path": "games/kota-chomp-dx/",
-      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
-      "source": "kotachomp-dx.gbsproj"
     },
     {
       "slug": "kotachomp-dx",
