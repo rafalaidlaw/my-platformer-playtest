@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-30T12:55:36.443Z",
+  "updated": "2026-11-30T13:44:34.713Z",
   "games": [
+    {
+      "slug": "ghosts-of-faces",
+      "title": "Ghosts of Faces",
+      "build": "rom-5c16a36",
+      "time": "2026-11-30T13:44:34.713Z",
+      "note": "PRESS START in Teeny Tiny; you in the street walk are Rafa's new figure; the height slide's second picture; the street's first line further right; the corner: you further behind; the platform: medium sprite, its words in the picture",
+      "path": "games/ghosts-of-faces/",
+      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
+      "source": "Ghosts of Faces.gbsproj"
+    },
     {
       "slug": "kota-chomp-dx",
       "title": "Kota Chomp DX",
@@ -10,16 +20,6 @@
       "path": "games/kota-chomp-dx/",
       "rom": "games/kota-chomp-dx/rom/kotachomp-dx.gbc",
       "source": "web export web3"
-    },
-    {
-      "slug": "ghosts-of-faces",
-      "title": "Ghosts of Faces",
-      "build": "rom-bf42c84",
-      "time": "2026-11-30T10:39:07.540Z",
-      "note": "Opening words set into the pictures (glimpse, corner, the street's sky); bridge lines earlier; escalator: he turns off in view before the paramedics; the escalator words in two",
-      "path": "games/ghosts-of-faces/",
-      "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
-      "source": "Ghosts of Faces.gbsproj"
     },
     {
       "slug": "kotachomp-dx",
