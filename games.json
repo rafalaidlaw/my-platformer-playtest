@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T01:04:39.589Z",
+  "updated": "2026-11-30T02:07:50.531Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-bb6b025",
-      "time": "2026-11-30T01:04:39.589Z",
-      "note": "PRESS START flashes on the title; the train under the viaduct moves on the My Future Self card",
+      "build": "rom-fb41252",
+      "time": "2026-11-30T02:07:50.531Z",
+      "note": "The card's train: its west end too, ends, an empty tunnel between trains, slower",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
