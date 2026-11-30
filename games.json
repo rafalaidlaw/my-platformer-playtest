@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T14:28:01.624Z",
+  "updated": "2026-11-30T17:05:45.221Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-6f28416",
-      "time": "2026-11-30T14:28:01.624Z",
-      "note": "A new slide after the glimpse: His hair is the wrong colour, jet black.; the height slide now reads He's the wrong height, too slender, as though I've been stretched out.",
+      "build": "rom-e7885b8",
+      "time": "2026-11-30T17:05:45.221Z",
+      "note": "The height slide reads: He's the wrong height, too slender, as though Time itself had stretched me out.",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
