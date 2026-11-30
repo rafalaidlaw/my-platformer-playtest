@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T21:29:03.600Z",
+  "updated": "2026-11-30T21:45:07.480Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-fed24b6",
-      "time": "2026-11-30T21:29:03.600Z",
-      "note": "The street pan: its words on one level line, further right; slower; the two of you on the street.",
+      "build": "rom-bac863c",
+      "time": "2026-11-30T21:45:07.480Z",
+      "note": "The street corner: the band and the hole above the roof's edge hide you both too.",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
