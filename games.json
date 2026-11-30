@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T17:57:31.948Z",
+  "updated": "2026-11-30T18:16:59.143Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-bf68ebb",
-      "time": "2026-11-30T17:57:31.948Z",
-      "note": "The street corner: the whole building now hides you both; its two lines one after the other, low.",
+      "build": "rom-26fa259",
+      "time": "2026-11-30T18:16:59.143Z",
+      "note": "The bridge: four lines, and walking back brings the earlier ones back to re-read.",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
