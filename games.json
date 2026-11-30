@@ -1,25 +1,25 @@
 {
-  "updated": "2026-11-30T06:40:18.592Z",
+  "updated": "2026-11-30T06:39:51.744Z",
   "games": [
-    {
-      "slug": "kota-chomp-dx",
-      "title": "kotachomp-dx",
-      "build": "d7063a0-vfloat",
-      "time": "2026-11-30T06:40:18.592Z",
-      "note": "Hovering up a column now draws the vertical jump's own tube - stepped aside with its drop shadow - so it reads as flying rather than walking. Hold A at the top of a jump.",
-      "path": "games/kota-chomp-dx/",
-      "rom": "games/kota-chomp-dx/rom/kotachomp-dx.gbc",
-      "source": "web export web"
-    },
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-e290157",
-      "time": "2026-11-30T04:32:15.546Z",
-      "note": "The height slide on Rafa's noir street: the words set against the wall's right edge, word by word",
+      "build": "rom-acaff5d",
+      "time": "2026-11-30T06:39:51.744Z",
+      "note": "New street-corner scene (he turns the corner, you follow); the walk's two sentences one after the other; the height slide's words placed as in Rafa's full picture",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
+    },
+    {
+      "slug": "kota-chomp-dx",
+      "title": "Kota Chomp DX",
+      "build": "d7063a0-feet",
+      "time": "2026-11-30T04:24:22.762Z",
+      "note": "Hover across the person: the body no longer vanishes over the feet, and the little step where a landing hover meets its own jump arc is gone.",
+      "path": "games/kota-chomp-dx/",
+      "rom": "games/kota-chomp-dx/rom/kotachomp-dx.gbc",
+      "source": "web export web"
     },
     {
       "slug": "kotachomp-dx",
