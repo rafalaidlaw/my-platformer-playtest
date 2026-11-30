@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-30T00:22:24.119Z",
+  "updated": "2026-11-30T00:30:10.557Z",
   "games": [
+    {
+      "slug": "kota-chomp-dx",
+      "title": "Kota Chomp DX",
+      "build": "d7063a0-turn",
+      "time": "2026-11-30T00:30:10.557Z",
+      "note": "Hover and turn: hold A at the top of a jump, then turn. The corner should stay up in the air with the body joined through it, instead of dropping a red bend onto the floor.",
+      "path": "games/kota-chomp-dx/",
+      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
+      "source": "kotachomp-dx.gbsproj"
+    },
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
@@ -10,16 +20,6 @@
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
-    },
-    {
-      "slug": "kota-chomp-dx",
-      "title": "Kota Chomp DX",
-      "build": "hover-1129d",
-      "time": "2026-11-29T22:47:15.545Z",
-      "note": "Floating up or down now shows it: the body steps aside with its shadow, the way the vertical jump already draws its arc, and the head and tail move across with it",
-      "path": "games/kota-chomp-dx/",
-      "rom": "games/kota-chomp-dx/rom/kotachomp.gb",
-      "source": "kotachomp-dx.gbsproj"
     },
     {
       "slug": "kotachomp-dx",
