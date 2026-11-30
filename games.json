@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T02:49:02.481Z",
+  "updated": "2026-11-30T03:58:04.407Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-ee69c63",
-      "time": "2026-11-30T02:49:02.481Z",
-      "note": "My Future Self card: the cars' lights drive slowly up the road and under the bridge",
+      "build": "rom-ef68403",
+      "time": "2026-11-30T03:58:04.407Z",
+      "note": "Chapter 1's subway platforms: Rafa's picture down the tracks, trains in from both ends, his door, you smaller up the platform; the two of you walk Rafa's snowy night street",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
