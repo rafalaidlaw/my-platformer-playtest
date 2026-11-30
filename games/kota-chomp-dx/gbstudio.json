@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rom": "rom/kotachomp.gb",
+  "rom": "rom/kotachomp-dx.gbc",
   "project": {
     "name": "kotachomp-dx",
     "author": "Rafa Laidlaw"
