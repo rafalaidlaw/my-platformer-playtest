@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T05:44:53.976Z",
+  "updated": "2026-12-01T15:11:03.272Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-b84f540",
-      "time": "2026-12-01T05:44:53.976Z",
-      "note": "Train wipe: on A at the content warning, Rafa's train frames go by and reveal the title",
+      "build": "rom-ab36431",
+      "time": "2026-12-01T15:11:03.272Z",
+      "note": "Title flash after the train wipe fixed; He's too tall picture 4px left, words 2px left; corner words on black; street words on a black bar; platform small sprite only",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
