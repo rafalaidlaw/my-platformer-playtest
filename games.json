@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T21:45:07.480Z",
+  "updated": "2026-12-01T02:58:53.417Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-bac863c",
-      "time": "2026-11-30T21:45:07.480Z",
-      "note": "The street corner: the band and the hole above the roof's edge hide you both too.",
+      "build": "rom-2bbcb07",
+      "time": "2026-12-01T02:58:53.417Z",
+      "note": "The street corner in Rafa's new picture: its words in the black band, the roof hiding you both.",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
