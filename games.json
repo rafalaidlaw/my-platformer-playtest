@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T02:58:53.417Z",
+  "updated": "2026-12-01T03:40:07.142Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-2bbcb07",
-      "time": "2026-12-01T02:58:53.417Z",
-      "note": "The street corner in Rafa's new picture: its words in the black band, the roof hiding you both.",
+      "build": "rom-e6f2995",
+      "time": "2026-12-01T03:40:07.142Z",
+      "note": "The content warning: Rafa's subway picture, its lights flickering on.",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
