@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T15:11:03.272Z",
+  "updated": "2026-12-01T16:33:27.448Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-ab36431",
-      "time": "2026-12-01T15:11:03.272Z",
-      "note": "Title flash after the train wipe fixed; He's too tall picture 4px left, words 2px left; corner words on black; street words on a black bar; platform small sprite only",
+      "build": "rom-d4efca6",
+      "time": "2026-12-01T16:33:27.448Z",
+      "note": "Train sound on the warning; corner cut along the parapet diagonal; snow at the corner; platform exit waits for its words",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
