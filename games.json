@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T03:53:19.834Z",
+  "updated": "2026-12-01T05:44:53.976Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-44c7d10",
-      "time": "2026-12-01T03:53:19.834Z",
-      "note": "The content warning just fades in, lit.",
+      "build": "rom-b84f540",
+      "time": "2026-12-01T05:44:53.976Z",
+      "note": "Train wipe: on A at the content warning, Rafa's train frames go by and reveal the title",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
