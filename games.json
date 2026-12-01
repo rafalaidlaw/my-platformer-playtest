@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T03:40:07.142Z",
+  "updated": "2026-12-01T03:47:50.041Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-e6f2995",
-      "time": "2026-12-01T03:40:07.142Z",
-      "note": "The content warning: Rafa's subway picture, its lights flickering on.",
+      "build": "rom-49758c7",
+      "time": "2026-12-01T03:47:50.041Z",
+      "note": "The content warning: the picture with the tracks; its lights flicker on at once, quickly.",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
