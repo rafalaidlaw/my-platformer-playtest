@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T13:49:47.910Z",
+  "updated": "2026-12-02T15:03:02.435Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-70e2c23",
-      "time": "2026-12-02T13:49:47.910Z",
-      "note": "Ghosts of Faces: the warning sign one yellow; the corner's snow not red under the words; the street's words along the bottom in Nope 8 Bold, no But; the bridge's lines centred",
+      "build": "rom-f85af1b",
+      "time": "2026-12-02T15:03:02.435Z",
+      "note": "Ghosts of Faces: no station at the bridge's end - off the edge to Broadview and Danforth; he crosses north and goes round the bank's corner, you follow into the subway",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
