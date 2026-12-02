@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T15:03:02.435Z",
+  "updated": "2026-12-02T16:25:41.363Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-f85af1b",
-      "time": "2026-12-02T15:03:02.435Z",
-      "note": "Ghosts of Faces: no station at the bridge's end - off the edge to Broadview and Danforth; he crosses north and goes round the bank's corner, you follow into the subway",
+      "build": "rom-7357935",
+      "time": "2026-12-02T16:25:41.363Z",
+      "note": "Ghosts of Faces: walk cycles at the corner; the street black under the words, snow falling; the intersection - his arrows, smallest sprites, updated bg, the painting's colours",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
