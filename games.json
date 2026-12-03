@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T19:55:10.723Z",
+  "updated": "2026-12-03T20:58:44.707Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-128e996",
-      "time": "2026-12-03T19:55:10.723Z",
-      "note": "The street corner's words by A, then on by itself; the intersection: two more waits, the buildings in front over you both",
+      "build": "rom-3575ace",
+      "time": "2026-12-03T20:58:44.707Z",
+      "note": "Broadview station from outside; walking back to the intersection and the bridge; the street's words pinned to the top",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
