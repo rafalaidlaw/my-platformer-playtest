@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T18:08:23.841Z",
+  "updated": "2026-12-03T19:55:10.723Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-2a0fee6",
-      "time": "2026-12-03T18:08:23.841Z",
-      "note": "No flash of the title as chapter 1's card (MY FUTURE SELF) comes up",
+      "build": "rom-128e996",
+      "time": "2026-12-03T19:55:10.723Z",
+      "note": "The street corner's words by A, then on by itself; the intersection: two more waits, the buildings in front over you both",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
