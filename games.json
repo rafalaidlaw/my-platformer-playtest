@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T16:39:27.667Z",
+  "updated": "2026-12-03T18:08:23.841Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-4ff2699",
-      "time": "2026-12-03T16:39:27.667Z",
-      "note": "The title's water shimmers from the row under the city; A skips the opening's pan and its shots' fades to their words; MY FUTURE SELF in the street's lettering",
+      "build": "rom-2a0fee6",
+      "time": "2026-12-03T18:08:23.841Z",
+      "note": "No flash of the title as chapter 1's card (MY FUTURE SELF) comes up",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
