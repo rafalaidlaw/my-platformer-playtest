@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-04T01:09:25.772Z",
+  "updated": "2026-12-04T04:56:40.899Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-475f6c1",
-      "time": "2026-12-04T01:09:25.772Z",
-      "note": "The title's pan: A as it sets out holds the note; the street's words split top and bottom; the warning's train moans",
+      "build": "rom-e0d7bfd",
+      "time": "2026-12-04T04:56:40.899Z",
+      "note": "Street words fade on; the bridge shorter; the city's lines at the intersection and the station; the station's large sprite in from the right; the train moans; the title's held note",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
