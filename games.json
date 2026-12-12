@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T23:17:32.603Z",
+  "updated": "2026-12-12T20:34:22.846Z",
   "games": [
     {
       "slug": "ghosts-of-faces",
       "title": "Ghosts of Faces",
-      "build": "rom-e0dff1e",
-      "time": "2026-12-11T23:17:32.603Z",
-      "note": "The subway's song: 99 for the Bit (Wu-Tang); Home Honey kept for later",
+      "build": "rom-74332f8",
+      "time": "2026-12-12T20:34:22.846Z",
+      "note": "The subway's song is now Piece of Shit on 99 (v4, Rafa's 11:17 save), from the hall to the empty platform",
       "path": "games/ghosts-of-faces/",
       "rom": "games/ghosts-of-faces/rom/ghosts-of-faces.gbc",
       "source": "Ghosts of Faces.gbsproj"
