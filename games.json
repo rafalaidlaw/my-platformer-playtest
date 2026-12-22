@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22T18:29:49.000Z",
+  "updated": "2026-12-22T22:23:54.000Z",
   "games": [
     {
       "slug": "kotachomp-vs",
       "title": "Kotachomp VS",
-      "build": "0000957-vs3",
-      "time": "2026-12-22T18:29:49.000Z",
-      "note": "NES, two cats. New: a 1 PLAYER / 2 PLAYERS menu - in one player the cartridge steers the second cat. Up/Down chooses, START begins; the big tile button hops. After a round START is a rematch, SELECT the menu.",
+      "build": "0000957-vs5",
+      "time": "2026-12-22T22:23:54.000Z",
+      "note": "NES, two cats. New: mice eat the poop, old poop turns to gold, B is the tongue. Food moves down the body and only grows you when the tail reaches it; sardines fall in, and go to bones if left. Fixed: a short cat no longer gets stuck jumping into a wall.",
       "path": "games/kotachomp-vs/",
       "rom": "games/kotachomp-vs/rom/kotachomp-vs.nes",
       "source": "kotachomp-vs (jsnes)"

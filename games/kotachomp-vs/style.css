@@ -31,3 +31,171 @@ html, body {
 
 /* Under the tile there is no room for the notes, and the tile's own pills say the rest */
 html.pt-on #about { display: none; }
+
+/* itch.io: the frame is the game and nothing else, as large as it goes */
+body.itch {
+  overflow: hidden;
+  touch-action: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+body.itch #about { display: none; }
+body.itch #game { position: fixed; inset: 0; width: auto; }
+body.itch #game canvas { width: 100%; height: 100%; object-fit: contain; }
+@media (orientation: portrait) {
+  body.itch #game canvas { height: auto; }
+}
+
+/* ---- GB Studio's on-screen pad, from its web player's stylesheet (MIT) ---- */
+#controller {
+  display: none;
+  position: fixed;
+  bottom: 0px;
+  height: 210px;
+  width: 100%;
+  touch-action: none;
+  opacity: 0.8;
+}
+
+#controller_dpad {
+  position: absolute;
+  bottom: 20px;
+  left: 0px;
+  width: 184px;
+  height: 184px;
+}
+
+#controller_dpad:before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 48px;
+  background: #5c5c5c;
+  background: radial-gradient(
+    ellipse at center,
+    #5c5c5c 0%,
+    #555 59%,
+    #5c5c5c 60%
+  );
+  position: absolute;
+  left: 68px;
+  top: 68px;
+}
+
+#controller_left {
+  position: absolute;
+  left: 20px;
+  top: 68px;
+  width: 48px;
+  height: 48px;
+  background: #666;
+  background: radial-gradient(ellipse at center, #666 0%, #5c5c5c 80%);
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+#controller_right {
+  position: absolute;
+  left: 116px;
+  top: 68px;
+  width: 48px;
+  height: 48px;
+  background: #666;
+  background: radial-gradient(ellipse at center, #666 0%, #5c5c5c 80%);
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+#controller_up {
+  position: absolute;
+  left: 68px;
+  top: 20px;
+  width: 48px;
+  height: 48px;
+  background: #666;
+  background: radial-gradient(ellipse at center, #666 0%, #5c5c5c 80%);
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+#controller_down {
+  position: absolute;
+  left: 68px;
+  top: 116px;
+  width: 48px;
+  height: 48px;
+  background: #666;
+  background: radial-gradient(ellipse at center, #666 0%, #5c5c5c 80%);
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+#controller_a {
+  position: absolute;
+  bottom: 110px;
+  right: 20px;
+}
+
+#controller_b {
+  position: absolute;
+  bottom: 80px;
+  right: 100px;
+}
+
+.roundBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 32px;
+  color: #440f1f;
+  line-height: 64px;
+  width: 64px;
+  height: 64px;
+  border-radius: 64px;
+  background: #870a4c;
+  background: radial-gradient(ellipse at center, #ab1465 0%, #8b1e57 100%);
+  box-shadow: 0px 4px 5px rgba(0, 0, 0, 0.2);
+}
+
+.capsuleBtn {
+  font-weight: bold;
+  font-size: 10px;
+  color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 40px;
+  text-transform: uppercase;
+  width: 64px;
+  height: 32px;
+  border-radius: 40px;
+  background: #222;
+  background: radial-gradient(ellipse at center, #666 0%, #555 100%);
+  box-shadow: 0px 4px 5px rgba(0, 0, 0, 0.2);
+}
+
+#controller_start {
+  position: absolute;
+  bottom: 20px;
+  right: 15px;
+}
+
+#controller_select {
+  position: absolute;
+  bottom: 20px;
+  right: 100px;
+}
+
+.btnPressed {
+  opacity: 0.5;
+}
+
+@media only screen and (min-width: 300px) and (orientation: landscape) {
+  #controller {
+    bottom: 50%;
+    transform: translateY(50%);
+    opacity: 0.5;
+  }
+}
