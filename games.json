@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T11:04:20.000Z",
+  "updated": "2026-12-22T16:18:45.000Z",
   "games": [
     {
       "slug": "kotachomp-vs",
       "title": "Kotachomp VS",
-      "build": "0000957-vs1",
-      "time": "2026-12-22T11:04:20.000Z",
+      "build": "0000957-vs2",
+      "time": "2026-12-22T16:18:45.000Z",
       "note": "NES, two cats. The tile is player 1 (big button hops); player 2 is a stand-in on a phone, or W A S D on a keyboard. Hop, wall bounce and bites.",
       "path": "games/kotachomp-vs/",
       "rom": "games/kotachomp-vs/rom/kotachomp-vs.nes",
