@@ -8,14 +8,9 @@
  * canvas inside #game. This page provides exactly those, so that script drives an NES
  * game unchanged and nothing on the site had to learn a second kind of player.
  *
- * ONE TILE IS ONE PLAYER, AND THE GAME IS FOR TWO. So the tile (and the arrow keys) are
- * player 1, and player 2 is a keyboard (WASD) or, until somebody touches those keys, a
- * stand-in that steers it: see `bot` below. ?p2=off leaves player 2 alone; ?p2=bot keeps
- * the stand-in whatever is pressed.
- *
- * The stand-in is NOT part of the game. It reads the cartridge's RAM by the addresses in
- * labels.json (written by tools/make_web.py from the linker's own label file) and holds
- * player 2's d-pad, which is all a second person could do.
+ * ONE TILE IS ONE PLAYER. The tile (and the arrow keys) are player 1; the game's own
+ * menu opens on one player, where the cartridge steers the second cat itself. Player 2's
+ * keys (WASD, G to hop) are for the two-player game on a keyboard.
  */
 "use strict";
 
@@ -28,7 +23,6 @@ var vm = { volume: 1 };
   const B = jsnes.Controller;
   const BTN = { A: B.BUTTON_A, B: B.BUTTON_B, Select: B.BUTTON_SELECT, Start: B.BUTTON_START,
     Up: B.BUTTON_UP, Down: B.BUTTON_DOWN, Left: B.BUTTON_LEFT, Right: B.BUTTON_RIGHT };
-  const params = new URLSearchParams(location.search);
   const canvas = document.getElementById("mainCanvas");
   const ctx2d = canvas.getContext("2d");
   const image = ctx2d.createImageData(W, SHOWN);
@@ -78,7 +72,7 @@ var vm = { volume: 1 };
   });
 
   // ---- buttons ---------------------------------------------------------------------------
-  // Each source (tile, keys, stand-in) holds its own set, and a button is down while any
+  // Each source (tile, keys) holds its own set, and a button is down while any
   // source holds it: letting go on one must not release what another still has.
   const held = [new Map(), new Map()]; // per player: button -> set of sources
   function press(player, name, source, down) {
@@ -103,66 +97,16 @@ var vm = { volume: 1 };
     KeyW: [1, "Up"], KeyS: [1, "Down"], KeyA: [1, "Left"], KeyD: [1, "Right"],
     KeyG: [1, "A"], KeyF: [1, "B"],
   };
-  let p2 = params.get("p2") || "auto"; // auto: the stand-in until player 2's keys are touched
   function key(e, down) {
     const k = KEYS[e.code];
     if (!k) return;
     e.preventDefault();
     if (down) audio.startPlayback();
-    if (k[0] === 1 && p2 === "auto") { p2 = "keys"; botRelease(); say(); }
     press(k[0], k[1], "keys", down);
   }
   addEventListener("keydown", (e) => { if (!e.repeat) key(e, true); });
   addEventListener("keyup", (e) => key(e, false));
   addEventListener("blur", () => { for (const m of held) for (const [n, s] of m) if (s.delete("keys") && !s.size) nes.buttonUp(held.indexOf(m) + 1, BTN[n]); });
-
-  // ---- player 2's stand-in ---------------------------------------------------------------
-  // Straight on unless the cell ahead is taken, and towards the nearest sardine when a turn
-  // is free. It looks one cell ahead and no further, so it boxes itself in and walks into
-  // bites: a sparring partner, not an opponent.
-  let lab = null, T = null, BD = null;
-  const DX = [1, 0, -1, 0], DY = [0, 1, 0, -1], DIRN = ["Right", "Down", "Left", "Up"];
-  const ram = (a) => nes.cpu.mem[a];
-  function open(x, y) {
-    if (x < 0 || x >= BD.w) { if (y < BD.hole_y0 || y > BD.hole_y1) return null; x = (x + BD.w) % BD.w; }
-    if (y < 0 || y >= BD.h) { if (x < BD.hole_x0 || x > BD.hole_x1) return null; y = (y + BD.h) % BD.h; }
-    const t = ram(lab.board + y * BD.w + x);
-    const free = t === T.floor || t === T.fish_l || t === T.fish_r || (t >= T.arch1 && t < T.font);
-    return free ? { x, y } : null;
-  }
-  function fishDistance(c) {
-    let best = 99;
-    for (let i = 0; i < lab.fish_n; i++) {
-      if (!ram(lab.fish_on + i)) continue;
-      const d = Math.abs(ram(lab.fish_x + i) - c.x) + Math.abs(ram(lab.fish_y + i) - c.y);
-      if (d < best) best = d;
-    }
-    return best;
-  }
-  let botHeld = null;
-  function botRelease() { if (botHeld) press(1, botHeld, "bot", false); botHeld = null; }
-  function bot() {
-    if (!lab || p2 === "keys" || p2 === "off") return;
-    botRelease();
-    if (ram(lab.state) !== 1 || ram(lab.paused) || ram(lab.bphase + 1) || ram(lab.jpos + 1)) return;
-    const x = ram(lab.hx + 1), y = ram(lab.hy + 1), d = ram(lab.dir + 1);
-    let pick = -1, score = 1e9;
-    for (const turn of [0, 1, 3]) { // straight, then each side; never back onto the neck
-      const nd = (d + turn) & 3;
-      const c = open(x + DX[nd], y + DY[nd]);
-      if (!c) continue;
-      const s = fishDistance(c) * 2 + (turn ? 1 : 0);
-      if (s < score) { score = s; pick = nd; }
-    }
-    if (pick >= 0 && pick !== d) { botHeld = DIRN[pick]; press(1, botHeld, "bot", true); }
-  }
-
-  function say() {
-    if (!note) return;
-    note.textContent = p2 === "keys" ? "Player 2: W A S D, G to hop"
-      : p2 === "off" ? "Player 2 is not being steered"
-      : "Player 2 is a stand-in (press W A S D to take it over)";
-  }
 
   // ---- the loop: emulated frames at the console's rate, whatever the screen's is ---------
   let last = 0, owed = 0;
@@ -173,23 +117,19 @@ var vm = { volume: 1 };
     last = now;
     if (owed > 4) owed = 4; // came back from a hidden tab: do not sprint to catch up
     let drew = false;
-    while (owed >= 1) { owed -= 1; bot(); nes.frame(); drew = true; }
+    while (owed >= 1) { owed -= 1; nes.frame(); drew = true; }
     if (drew) ctx2d.putImageData(image, 0, 0);
   }
 
   const v = encodeURIComponent((window.PLAYTILE_BUILD && window.PLAYTILE_BUILD.build) || Date.now());
-  Promise.all([
-    fetch(`rom/kotachomp-vs.nes?v=${v}`).then((r) => { if (!r.ok) throw new Error("no ROM"); return r.arrayBuffer(); }),
-    fetch(`labels.json?v=${v}`).then((r) => r.json()),
-  ]).then(([rom, info]) => {
+  fetch(`rom/kotachomp-vs.nes?v=${v}`).then((r) => { if (!r.ok) throw new Error("no ROM"); return r.arrayBuffer(); }).then((rom) => {
     const bytes = new Uint8Array(rom);
     let s = "";
     for (let i = 0; i < bytes.length; i += 8192) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
     nes.loadROM(s);
-    lab = info.labels; T = info.tiles; BD = info.board;
-    say();
+    if (note) note.textContent = "Up / Down chooses 1 or 2 players. Player 2: W A S D, G to hop";
     requestAnimationFrame(tick);
   }).catch((e) => { if (note) note.textContent = `Could not start: ${e.message}`; });
 
-  window.kotachompVs = { nes, press, held, get p2() { return p2; } };
+  window.kotachompVs = { nes, press, held };
 })();
