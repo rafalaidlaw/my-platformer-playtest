@@ -1,0 +1,33 @@
+/* The page without the Playtile layer (a desktop browser). With it on, the playtest
+   site's playtile.css places #game itself and these rules give way. */
+html, body {
+  margin: 0;
+  background: #121317;
+  color: #c9ced8;
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+
+#game {
+  width: min(100vw, calc((100vh - 96px) * 8 / 7));
+  margin: 0 auto;
+  background: #000;
+}
+
+#game canvas {
+  display: block;
+  width: 100%;
+  image-rendering: pixelated;
+}
+
+#about {
+  max-width: 640px;
+  margin: 8px auto;
+  padding: 0 12px;
+  text-align: center;
+}
+
+#about p { margin: 4px 0; }
+#about a { color: #8ab4ff; }
+
+/* Under the tile there is no room for the notes, and the tile's own pills say the rest */
+html.pt-on #about { display: none; }
