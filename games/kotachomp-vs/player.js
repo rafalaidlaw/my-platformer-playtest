@@ -53,6 +53,11 @@ var vm = { volume: 1 };
       this.node.onaudioprocess = (e) => {
         const L = e.outputBuffer.getChannelData(0), R = e.outputBuffer.getChannelData(1);
         const v = vm.volume;
+        // Samples only ever pile up - a hitch, a phone that held the sound back - and what has
+        // piled up is delay: 170 ms of it, for the rest of the session. Past 85 it is cut to 50.
+        if (((this.wr - this.rd) & (this.size - 1)) > this.ctx.sampleRate * 0.085) {
+          this.rd = (this.wr - Math.round(this.ctx.sampleRate * 0.05) + this.size) & (this.size - 1);
+        }
         for (let i = 0; i < L.length; i++) {
           if (this.rd === this.wr) { L[i] = R[i] = 0; continue; } // ran dry: silence, not a stutter
           L[i] = this.l[this.rd] * v; R[i] = this.r[this.rd] * v;
