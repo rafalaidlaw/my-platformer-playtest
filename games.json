@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T00:50:50.000Z",
+  "updated": "2026-12-23T03:46:19.000Z",
   "games": [
     {
       "slug": "kotachomp-vs",
       "title": "Kotachomp VS",
-      "build": "0000957-vs7",
-      "time": "2026-12-23T00:50:50.000Z",
-      "note": "Cats evolve at 100 and 200 wins; small cats bounce off an evolved one but can jump it; mice come from the nearest hole",
+      "build": "0000957-vs8",
+      "time": "2026-12-23T03:46:19.000Z",
+      "note": "Fixed: reaching 100 did not evolve you if any of your body was still over a jump",
       "path": "games/kotachomp-vs/",
       "rom": "games/kotachomp-vs/rom/kotachomp-vs.nes",
       "source": "kotachomp-vs (jsnes)"
