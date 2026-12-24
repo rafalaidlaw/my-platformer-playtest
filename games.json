@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T20:08:12.000Z",
+  "updated": "2026-12-24T20:25:14.000Z",
   "games": [
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
       "build": "ae19e1b-dirty",
-      "time": "2026-12-24T20:05:40.000Z",
-      "note": "The boss: once the submarine is done firing it comes closer, and the starfish hipster climbs out, jumps off the top and lands to fight. Dodge his starfish and his jumps, and shoot him down his own row",
+      "time": "2026-12-24T20:25:14.000Z",
+      "note": "Shrimpy comes in 5 seconds after the last crab: sometimes it took over 20",
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
