@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:17:19.000Z",
+  "updated": "2026-12-24T19:54:26.000Z",
   "games": [
     {
       "slug": "air-mail-delivery",
@@ -14,9 +14,9 @@
     {
       "slug": "kotachomp-vs",
       "title": "Kotachomp VS",
-      "build": "0000957-vs14",
-      "time": "2026-12-24T18:01:37.000Z",
-      "note": "the feet are gone, sardines fall on their own again",
+      "build": "vs15",
+      "time": "2026-12-24T19:54:26.000Z",
+      "note": "Music, and a fix for stray tiles after a long bite",
       "path": "games/kotachomp-vs/",
       "rom": "games/kotachomp-vs/rom/kotachomp-vs.nes",
       "source": "kotachomp-vs (jsnes)"
