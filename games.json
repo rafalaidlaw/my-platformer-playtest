@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T19:54:26.000Z",
+  "updated": "2026-12-24T20:05:40.000Z",
   "games": [
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
       "build": "ae19e1b-dirty",
-      "time": "2026-12-24T19:17:19.000Z",
-      "note": "The submarine battle, after Shrimpy's big heart: change rows to dodge the missiles, and jump and shoot from the top row to sink it",
+      "time": "2026-12-24T20:05:40.000Z",
+      "note": "The boss: once the submarine is done firing it comes closer, and the starfish hipster climbs out, jumps off the top and lands to fight. Dodge his starfish and his jumps, and shoot him down his own row",
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
