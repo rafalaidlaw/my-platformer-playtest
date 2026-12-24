@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:35:16.000Z",
+  "updated": "2026-12-24T16:45:23.000Z",
   "games": [
     {
       "slug": "air-mail-delivery",
@@ -14,9 +14,9 @@
     {
       "slug": "kotachomp-vs",
       "title": "Kotachomp VS",
-      "build": "0000957-vs12",
-      "time": "2026-12-24T02:16:14.000Z",
-      "note": "The Game Boy's own feet and walls; food comes out as poop or vomit when you evolve",
+      "build": "0000957-vs13",
+      "time": "2026-12-24T16:45:23.000Z",
+      "note": "the feet no longer flicker: cats are drawn into them",
       "path": "games/kotachomp-vs/",
       "rom": "games/kotachomp-vs/rom/kotachomp-vs.nes",
       "source": "kotachomp-vs (jsnes)"
