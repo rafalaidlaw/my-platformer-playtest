@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T18:01:37.000Z",
+  "updated": "2026-12-24T18:03:54.000Z",
   "games": [
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
       "build": "ae19e1b-dirty",
-      "time": "2026-12-24T15:35:16.000Z",
-      "note": "Mines catch the dog on the ground, even just after a lane change, and hold him still (no lane change, jump or shot) while the blast is up; a shot down a starfish's lane blows it up before it reaches him",
+      "time": "2026-12-24T18:03:54.000Z",
+      "note": "New order of events: 3 starfish lined up, shells + starfish with a crab behind (shell toss, then up/down in the air lands on it), the 3-crab fight (2 shots each with knock-back, crabs give up at 20 s and 30 s), the heart shell (shoot it, run into the heart), 3 more starfish, Shrimpy, then a big heart. Crab knock-back and heart art are drafts.",
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
