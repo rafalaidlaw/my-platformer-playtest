@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="stylesheet" href="css/style.css?v=ae19e1b-dirty" />
+    <title>Air Mail Delivery</title>
+    <meta name="author" content="rafal" />
+    <style type="text/css"> body { background-color:#202850; }</style>
+    
+      <!-- Playtile mode: the block the playtest site's publisher injects -->
+    <meta name="robots" content="noindex" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Playtests" />
+    <meta name="theme-color" content="#121317" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="../../manifest.webmanifest?v=20261224T040403" />
+    <link rel="apple-touch-icon" href="../../playtile/icon-180.png?v=20261224T040403" />
+    <link rel="stylesheet" href="../../playtile/playtile.css?v=20261224T040403" />
+    <script>window.PLAYTILE_BUILD = {"build":"ae19e1b-dirty","time":"2026-12-24T04:04:03.000Z","page":"game","slug":"air-mail-delivery","title":"Air Mail Delivery","home":"../../"};</script>
+    <script>
+      // The tile layer is for a phone. Where the main pointer is a mouse it isn't loaded,
+      // unless ?playtile= or a saved choice asks for it: a touchscreen laptop would
+      // otherwise get the portrait-only layout over the game.
+      (function () {
+        var saved = null;
+        try { saved = localStorage.getItem("playtile.mode"); } catch (e) {}
+        var asked = /[?&]playtile=/.test(location.search);
+        var mouse = window.matchMedia && matchMedia("(pointer: fine)").matches;
+        if (asked || saved || !mouse) document.write('<script src="../../playtile/playtile.js?v=20261224T040403"><\/script>');
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="game">
+      <canvas id="mainCanvas" width="256" height="224">No Canvas Support</canvas>
+    </div>
+    <div id="controller">
+      <div id="controller_dpad">
+        <div id="controller_left"></div>
+        <div id="controller_right"></div>
+        <div id="controller_up"></div>
+        <div id="controller_down"></div>
+      </div>
+      <div id="controller_select" class="capsuleBtn">Select</div>
+      <div id="controller_start" class="capsuleBtn">Start</div>
+      <div id="controller_b" class="roundBtn">B</div>
+      <div id="controller_a" class="roundBtn">A</div>
+    </div>      
+    <script src="js/binjgb.js?v=ae19e1b-dirty"></script>
+    <script src="js/script.js?v=ae19e1b-dirty"></script>
+    <script src="js/debugger.js?v=ae19e1b-dirty"></script>
+</body>

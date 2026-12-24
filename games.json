@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-24T02:16:14.000Z",
+  "updated": "2026-12-24T04:04:03.000Z",
   "games": [
+    {
+      "slug": "air-mail-delivery",
+      "title": "Air Mail Delivery",
+      "build": "ae19e1b-dirty",
+      "time": "2026-12-24T04:04:03.000Z",
+      "note": "Shrimpy fights on, slash, throw, throw, until 3 shots beat him; the crab every lap",
+      "path": "games/air-mail-delivery/",
+      "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
+      "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
+    },
     {
       "slug": "kotachomp-vs",
       "title": "Kotachomp VS",
