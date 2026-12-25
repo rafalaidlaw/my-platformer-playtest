@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T09:49:22.000Z",
+  "updated": "2026-12-25T14:59:15.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "448954f",
-      "time": "2026-12-25T09:49:22.000Z",
-      "note": "Albie and the Witch, the whole story scaffolded: World on the title starts it (placeholders where art is still to come)",
+      "build": "fdebe14",
+      "time": "2026-12-25T14:59:15.000Z",
+      "note": "The way back from the dam is pointed now: east over the bridge, into the chapel, then the island's dock crosses the dry lake bed to the mountain",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
