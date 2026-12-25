@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:49:43.000Z",
+  "updated": "2026-12-25T01:16:52.000Z",
   "games": [
     {
       "slug": "air-mail-delivery",
@@ -14,9 +14,9 @@
     {
       "slug": "kotachomp-vs",
       "title": "Kotachomp VS",
-      "build": "vs16",
-      "time": "2026-12-24T20:08:12.000Z",
-      "note": "Hold B to inhale, and the little cats are shaded",
+      "build": "vs17",
+      "time": "2026-12-25T01:16:52.000Z",
+      "note": "hold B to float: pass over everything on the floor, cut what is in the air",
       "path": "games/kotachomp-vs/",
       "rom": "games/kotachomp-vs/rom/kotachomp-vs.nes",
       "source": "kotachomp-vs (jsnes)"
