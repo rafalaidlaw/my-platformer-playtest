@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-25T01:16:52.000Z",
+  "updated": "2026-12-25T09:49:22.000Z",
   "games": [
+    {
+      "slug": "orphan-funeral-episode-1",
+      "title": "Orphan Funeral Episode 1",
+      "build": "448954f",
+      "time": "2026-12-25T09:49:22.000Z",
+      "note": "Albie and the Witch, the whole story scaffolded: World on the title starts it (placeholders where art is still to come)",
+      "path": "games/orphan-funeral-episode-1/",
+      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
+      "source": "Orphan Funeral Episode 1.gbsproj"
+    },
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
