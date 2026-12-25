@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T18:34:22.000Z",
+  "updated": "2026-12-25T19:41:00.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "58210e9",
-      "time": "2026-12-25T18:34:22.000Z",
-      "note": "The moon angel's card battle on the parted-water arena (the user's 4_boss_arena GIF), animated",
+      "build": "ae81036",
+      "time": "2026-12-25T19:41:00.000Z",
+      "note": "The parted water: the trench, its crabs and shrimp, the angel at its east end",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
