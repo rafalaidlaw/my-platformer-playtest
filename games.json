@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T19:41:00.000Z",
+  "updated": "2026-12-25T20:53:08.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "ae81036",
-      "time": "2026-12-25T19:41:00.000Z",
-      "note": "The parted water: the trench, its crabs and shrimp, the angel at its east end",
+      "build": "b1fb7bd-dirty",
+      "time": "2026-12-25T20:53:08.000Z",
+      "note": "The wave chase: after the moon angel, run from the wall of water",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
