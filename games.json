@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:39:05.000Z",
+  "updated": "2026-12-26T19:15:50.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
@@ -24,9 +24,9 @@
     {
       "slug": "kotachomp-vs",
       "title": "Kotachomp VS",
-      "build": "vs17",
-      "time": "2026-12-25T01:16:52.000Z",
-      "note": "hold B to float: pass over everything on the floor, cut what is in the air",
+      "build": "vs18",
+      "time": "2026-12-26T19:15:50.000Z",
+      "note": "each cat has a shadow of its own colour, and it goes round corners",
       "path": "games/kotachomp-vs/",
       "rom": "games/kotachomp-vs/rom/kotachomp-vs.nes",
       "source": "kotachomp-vs (jsnes)"
