@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T15:53:00.000Z",
+  "updated": "2026-12-26T16:39:05.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "5e8e8a2",
-      "time": "2026-12-26T15:53:00.000Z",
-      "note": "The chapel's door is easy to walk into",
+      "build": "61be5ef",
+      "time": "2026-12-26T16:39:05.000Z",
+      "note": "The intro skipped: the name's screen straight onto the island",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
