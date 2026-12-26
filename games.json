@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T11:47:09.000Z",
+  "updated": "2026-12-26T15:53:00.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "e650a20",
-      "time": "2026-12-26T11:47:09.000Z",
-      "note": "Rafa Bale's cave is your tide pool grotto (up into the doorway at the island's top right); talk to him for his cutaway and save; the chapel door leads into the cathedral",
+      "build": "5e8e8a2",
+      "time": "2026-12-26T15:53:00.000Z",
+      "note": "The chapel's door is easy to walk into",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
