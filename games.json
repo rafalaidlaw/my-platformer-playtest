@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T15:00:18.000Z",
+  "updated": "2026-12-27T16:26:06.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "abc106a",
-      "time": "2026-12-27T15:00:18.000Z",
-      "note": "The cathedral is one walkable room on the autumn art: walk in through the chapel door, the camera pans round it, walk behind the pews, pillars and pulpit",
+      "build": "95bc024",
+      "time": "2026-12-27T16:26:06.000Z",
+      "note": "No left pillar in the cathedral, the priest seated on his bench, and the time stands still on the island, bridge and cathedral: the day and night cycle starts on the beach",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
