@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T23:52:50.000Z",
+  "updated": "2026-12-28T23:56:23.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "86d378a",
-      "time": "2026-12-28T11:26:44.000Z",
-      "note": "The graveyard battle: title, Card Battle, Sun and Moon (Paces is the old duel). Tap a direction then A or B, or hold A or B and press directions; up to 3 cards a turn; Select a new hand; Down a card's words.",
+      "build": "2b24570",
+      "time": "2026-12-28T23:56:23.000Z",
+      "note": "Graveyard battle with the tarot cards (Card Battle, Sun and Moon)",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
