@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T02:22:21.000Z",
+  "updated": "2026-12-28T02:58:57.000Z",
   "games": [
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
       "build": "ae19e1b-dirty",
-      "time": "2026-12-28T02:22:21.000Z",
-      "note": "Start pauses (Start again carries on). Stomping a crab gives back the up/down lane change in the air. Shrimpy's hit poses now show where he stands, not up in the sea",
+      "time": "2026-12-28T02:58:57.000Z",
+      "note": "Shrimpy: dodge his claw by changing lanes, then shoot him from the lane above while the claw is out. Every shot that hits him now counts (hit pose, 3 to beat him). From the lane below, shots pass under his board.",
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
