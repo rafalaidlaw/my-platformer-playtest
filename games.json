@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T17:39:28.000Z",
+  "updated": "2026-12-28T00:10:11.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "588b119",
-      "time": "2026-12-27T17:39:28.000Z",
-      "note": "The cathedral: walk behind the whole near wall, the arch too; your feet stop at the bottom of its art",
+      "build": "481b6b8",
+      "time": "2026-12-28T00:10:11.000Z",
+      "note": "The new card duel, Paces, in place of the old everywhere",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
