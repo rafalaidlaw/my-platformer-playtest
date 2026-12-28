@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T00:10:11.000Z",
+  "updated": "2026-12-28T01:52:59.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "481b6b8",
-      "time": "2026-12-28T00:10:11.000Z",
-      "note": "The new card duel, Paces, in place of the old everywhere",
+      "build": "c04c883",
+      "time": "2026-12-28T01:52:59.000Z",
+      "note": "The cathedral's pulpit golden",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
