@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-28T09:21:28.000Z",
+  "updated": "2026-12-28T11:26:44.000Z",
   "games": [
+    {
+      "slug": "orphan-funeral-episode-1",
+      "title": "Orphan Funeral Episode 1",
+      "build": "86d378a",
+      "time": "2026-12-28T11:26:44.000Z",
+      "note": "The graveyard battle: title, Card Battle, Sun and Moon (Paces is the old duel). Tap a direction then A or B, or hold A or B and press directions; up to 3 cards a turn; Select a new hand; Down a card's words.",
+      "path": "games/orphan-funeral-episode-1/",
+      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
+      "source": "Orphan Funeral Episode 1.gbsproj"
+    },
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
@@ -10,16 +20,6 @@
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
-    },
-    {
-      "slug": "orphan-funeral-episode-1",
-      "title": "Orphan Funeral Episode 1",
-      "build": "c04c883",
-      "time": "2026-12-28T01:52:59.000Z",
-      "note": "The cathedral's pulpit golden",
-      "path": "games/orphan-funeral-episode-1/",
-      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
-      "source": "Orphan Funeral Episode 1.gbsproj"
     },
     {
       "slug": "kotachomp-vs",
