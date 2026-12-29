@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29T19:16:59.000Z",
+  "updated": "2026-12-29T20:46:31.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "2bcb9d3",
-      "time": "2026-12-29T19:16:59.000Z",
-      "note": "The bell tower: the stairs' run, the platform and Gabriel's eyes",
+      "build": "0f15d12",
+      "time": "2026-12-29T20:46:31.000Z",
+      "note": "The tablets' room under the cathedral: down the crypt door with the cross (under the terrace). Read the tablets; with Sin 7 they open onto the crypt.",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
