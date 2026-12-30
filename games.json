@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30T16:29:39.000Z",
+  "updated": "2026-12-30T17:13:51.000Z",
   "games": [
+    {
+      "slug": "orphan-funeral-episode-1",
+      "title": "Orphan Funeral Episode 1",
+      "build": "2b8ca99",
+      "time": "2026-12-30T17:13:51.000Z",
+      "note": "Bell tower: DEAD ORPHAN, the circle, the skeleton and Gabriel's laugh no longer lose tiles on the web player; LEFT OR RIGHT? on one row (left/right to pick); visit 2 asks LEFT OR RIGHT? after TRY AGAIN? YES",
+      "path": "games/orphan-funeral-episode-1/",
+      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
+      "source": "Orphan Funeral Episode 1.gbsproj"
+    },
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
@@ -10,16 +20,6 @@
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
-    },
-    {
-      "slug": "orphan-funeral-episode-1",
-      "title": "Orphan Funeral Episode 1",
-      "build": "cda6469",
-      "time": "2026-12-30T02:31:13.000Z",
-      "note": "Bug sweep: A skips the bell tower's reach, no talk again with A held, a fallen foe stays in its grave after the lightning, DEAD ORPHAN's tiles",
-      "path": "games/orphan-funeral-episode-1/",
-      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
-      "source": "Orphan Funeral Episode 1.gbsproj"
     },
     {
       "slug": "kotachomp-vs",
