@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T17:13:51.000Z",
+  "updated": "2026-12-30T22:07:51.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "2b8ca99",
-      "time": "2026-12-30T17:13:51.000Z",
-      "note": "Bell tower: DEAD ORPHAN, the circle, the skeleton and Gabriel's laugh no longer lose tiles on the web player; LEFT OR RIGHT? on one row (left/right to pick); visit 2 asks LEFT OR RIGHT? after TRY AGAIN? YES",
+      "build": "ff45108",
+      "time": "2026-12-30T22:07:51.000Z",
+      "note": "The auction, version 3, part 1 (Start a new game, or Cutscenes on the title); find the witch on the island to talk to her",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
