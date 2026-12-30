@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T22:34:51.000Z",
+  "updated": "2026-12-30T22:51:13.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "16dfad6",
-      "time": "2026-12-30T22:34:51.000Z",
-      "note": "The auction, part 2: the witch flies in (Cutscenes > The Auction, or a new World game)",
+      "build": "68b066f",
+      "time": "2026-12-30T22:51:13.000Z",
+      "note": "The auction, part 3: the grave and the lightning (Cutscenes > The Auction, or a new World game)",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
