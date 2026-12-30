@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30T02:31:13.000Z",
+  "updated": "2026-12-30T16:29:39.000Z",
   "games": [
+    {
+      "slug": "air-mail-delivery",
+      "title": "Air Mail Delivery",
+      "build": "ae19e1b-dirty",
+      "time": "2026-12-30T16:29:39.000Z",
+      "note": "Crab fight: the crabs no longer give up and leave. You have to beat all three (top, middle and bottom) to get to the heart shell and on to Shrimpy. Also still in: Continue after dying at the submarine restarts at the submarine.",
+      "path": "games/air-mail-delivery/",
+      "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
+      "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
+    },
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
@@ -10,16 +20,6 @@
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
-    },
-    {
-      "slug": "air-mail-delivery",
-      "title": "Air Mail Delivery",
-      "build": "ae19e1b-dirty",
-      "time": "2026-12-28T09:21:28.000Z",
-      "note": "Continue at the submarine: die in the submarine fight (or to the boss who climbs out of it), press Start on the game over screen, and you run for a second, then the submarine surfaces again with full health. Dying anywhere before the submarine, or after the boss is beaten, still starts from the beginning.",
-      "path": "games/air-mail-delivery/",
-      "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
-      "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
     },
     {
       "slug": "kotachomp-vs",
