@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T23:04:28.000Z",
+  "updated": "2026-12-30T23:33:58.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "cc56946",
-      "time": "2026-12-30T23:04:28.000Z",
-      "note": "The auction, part 4: HERE YOU GO! to SOLD! (Cutscenes > The Auction, or a new World game)",
+      "build": "8a43daf",
+      "time": "2026-12-30T23:33:58.000Z",
+      "note": "The auction, version 3, all five parts: TO THE LOWEST BIDDER! to the end, then the island; Cutscenes on the title",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
