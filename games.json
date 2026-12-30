@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29T20:46:31.000Z",
+  "updated": "2026-12-30T01:37:42.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "0f15d12",
-      "time": "2026-12-29T20:46:31.000Z",
-      "note": "The tablets' room under the cathedral: down the crypt door with the cross (under the terrace). Read the tablets; with Sin 7 they open onto the crypt.",
+      "build": "4d8f182",
+      "time": "2026-12-30T01:37:42.000Z",
+      "note": "Bell tower visits 1-5, battle scrolls, bottled lightning (Start throws, Select picks; thin lightning; stun one exchange; no redraw); boxes no longer freeze cutscenes",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
