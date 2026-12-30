@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T22:07:51.000Z",
+  "updated": "2026-12-30T22:34:51.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "ff45108",
-      "time": "2026-12-30T22:07:51.000Z",
-      "note": "The auction, version 3, part 1 (Start a new game, or Cutscenes on the title); find the witch on the island to talk to her",
+      "build": "16dfad6",
+      "time": "2026-12-30T22:34:51.000Z",
+      "note": "The auction, part 2: the witch flies in (Cutscenes > The Auction, or a new World game)",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
