@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T01:37:42.000Z",
+  "updated": "2026-12-30T02:31:13.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "4d8f182",
-      "time": "2026-12-30T01:37:42.000Z",
-      "note": "Bell tower visits 1-5, battle scrolls, bottled lightning (Start throws, Select picks; thin lightning; stun one exchange; no redraw); boxes no longer freeze cutscenes",
+      "build": "cda6469",
+      "time": "2026-12-30T02:31:13.000Z",
+      "note": "Bug sweep: A skips the bell tower's reach, no talk again with A held, a fallen foe stays in its grave after the lightning, DEAD ORPHAN's tiles",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
