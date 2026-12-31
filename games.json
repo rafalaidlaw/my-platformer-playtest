@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T17:23:18.000Z",
+  "updated": "2026-12-31T18:50:53.000Z",
   "games": [
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
       "build": "e24b451-dirty",
-      "time": "2026-12-31T17:23:18.000Z",
-      "note": "Beat Shrimpy: his surfboard stays behind with a heart sitting on it. Stay on its lane and run into it to heal fully; change lanes and it goes by. The submarine now gives up after 20 seconds instead of 45.",
+      "time": "2026-12-31T18:50:53.000Z",
+      "note": "Jump over a starfish: it shouldn't go off, on any lane, even if you land with it still under you. The big dog's feet now sit on the middle of each lane, and jumping no longer makes him pop down as he leaves the ground or pop up on the way down.",
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
