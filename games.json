@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T20:50:33.000Z",
+  "updated": "2026-12-31T21:16:15.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "82f8939-dirty",
-      "time": "2026-12-31T20:50:33.000Z",
-      "note": "No-outline packet step 2: the tablets' room under the cathedral now shows the packet's no-outline pictures (shut, opening, open).",
+      "build": "6103444",
+      "time": "2026-12-31T21:16:15.000Z",
+      "note": "No-outline packet step 3: the cathedral in flat colours (left pillar gone, golden pulpit). Start a new game, walk to the chapel door.",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
