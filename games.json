@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T19:25:06.000Z",
+  "updated": "2026-12-31T20:22:14.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "93e0b0f",
-      "time": "2026-12-31T19:25:06.000Z",
-      "note": "No-outline packet step 1: Title > Cutscenes > Albie and the Witch (last on the list). The undercroft, Albie at 24 walked with the d-pad, the witch at 46 on two palettes going through all her moves. B back.",
+      "build": "5c88d35",
+      "time": "2026-12-31T20:22:14.000Z",
+      "note": "A new game no longer plays the auction: the name's screen goes straight onto the island. The auction is on Title > Cutscenes.",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
