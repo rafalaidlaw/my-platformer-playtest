@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-31T18:50:53.000Z",
+  "updated": "2026-12-31T19:25:06.000Z",
   "games": [
+    {
+      "slug": "orphan-funeral-episode-1",
+      "title": "Orphan Funeral Episode 1",
+      "build": "93e0b0f",
+      "time": "2026-12-31T19:25:06.000Z",
+      "note": "No-outline packet step 1: Title > Cutscenes > Albie and the Witch (last on the list). The undercroft, Albie at 24 walked with the d-pad, the witch at 46 on two palettes going through all her moves. B back.",
+      "path": "games/orphan-funeral-episode-1/",
+      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
+      "source": "Orphan Funeral Episode 1.gbsproj"
+    },
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
@@ -10,16 +20,6 @@
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
-    },
-    {
-      "slug": "orphan-funeral-episode-1",
-      "title": "Orphan Funeral Episode 1",
-      "build": "e4968c0",
-      "time": "2026-12-31T11:25:46.000Z",
-      "note": "The auction as a cinematic: no A, the animatic's timing",
-      "path": "games/orphan-funeral-episode-1/",
-      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
-      "source": "Orphan Funeral Episode 1.gbsproj"
     },
     {
       "slug": "kotachomp-vs",
