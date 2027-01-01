@@ -1,6 +1,16 @@
 {
-  "updated": "2027-01-01T17:10:15.000Z",
+  "updated": "2027-01-01T17:47:20.000Z",
   "games": [
+    {
+      "slug": "orphan-funeral-episode-1",
+      "title": "Orphan Funeral Episode 1",
+      "build": "7d89f61",
+      "time": "2027-01-01T17:47:20.000Z",
+      "note": "The telescope scene starts on the lawn by the gravestone; her first three lines stay in one box. Walk behind the chapel and up wider stairs; in the cathedral walk up to the back wall, only the pulpit covers you. New: Cutscenes > Tower: No Outline (the flat bell tower platform, as the Hiker).",
+      "path": "games/orphan-funeral-episode-1/",
+      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
+      "source": "Orphan Funeral Episode 1.gbsproj"
+    },
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
@@ -10,16 +20,6 @@
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
-    },
-    {
-      "slug": "orphan-funeral-episode-1",
-      "title": "Orphan Funeral Episode 1",
-      "build": "c507e92-dirty",
-      "time": "2027-01-01T14:48:43.000Z",
-      "note": "The witch's scarf flows in the breeze in the telescope scene",
-      "path": "games/orphan-funeral-episode-1/",
-      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
-      "source": "Orphan Funeral Episode 1.gbsproj"
     },
     {
       "slug": "kotachomp-vs",
