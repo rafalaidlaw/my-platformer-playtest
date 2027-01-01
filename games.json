@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T07:14:16.000Z",
+  "updated": "2027-01-01T13:04:34.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "50f22af",
-      "time": "2027-01-01T07:14:16.000Z",
-      "note": "The telescope scene: A at the witch on the island's point plays the packet's animatic (version 10), 11 boxes, back on the island after",
+      "build": "8a9fa5d",
+      "time": "2027-01-01T13:04:34.000Z",
+      "note": "The telescope scene's version 16: the broom baked in, the cross on the mountain, OUI. C'EST BON., WEEE! SAY BON BON!; the Hiker centred turning",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
