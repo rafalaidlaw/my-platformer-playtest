@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T22:40:58.000Z",
+  "updated": "2027-01-01T03:15:08.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "3b62527",
-      "time": "2026-12-31T22:40:58.000Z",
-      "note": "No-outline packet step 4: the island you start on is the packet's flat-colour church island. The lake's ripples shimmer, the witch sits on her broom where she was painted, and the chapel door is a tile to the left. Start a new game.",
+      "build": "7a5dfcc",
+      "time": "2027-01-01T03:15:08.000Z",
+      "note": "The telescope witch on the island's point; no orphans on the island for now; World starts as the Hiker named Albie (no select or name screen); a fix for torn walk frames on busy passes",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
