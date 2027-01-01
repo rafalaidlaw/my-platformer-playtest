@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T13:55:04.000Z",
+  "updated": "2027-01-01T14:48:43.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "806dae4",
-      "time": "2027-01-01T13:55:04.000Z",
-      "note": "The telescope scene starts as Albie comes down the lawn to the witch, and ends back left of her; her broken broom baked into the island",
+      "build": "c507e92-dirty",
+      "time": "2027-01-01T14:48:43.000Z",
+      "note": "The witch's scarf flows in the breeze in the telescope scene",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
