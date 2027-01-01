@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T04:25:29.000Z",
+  "updated": "2027-01-01T07:14:16.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "d5f8585",
-      "time": "2027-01-01T04:25:29.000Z",
-      "note": "Albie without outlines: the Hiker you play is drawn from albie-24",
+      "build": "50f22af",
+      "time": "2027-01-01T07:14:16.000Z",
+      "note": "The telescope scene: A at the witch on the island's point plays the packet's animatic (version 10), 11 boxes, back on the island after",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
