@@ -1,6 +1,16 @@
 {
-  "updated": "2027-01-01T14:48:43.000Z",
+  "updated": "2027-01-01T17:10:15.000Z",
   "games": [
+    {
+      "slug": "air-mail-delivery",
+      "title": "Air Mail Delivery",
+      "build": "e24b451-dirty",
+      "time": "2027-01-01T17:10:15.000Z",
+      "note": "The big dog's run has proper feet in its stride (back foot flat, toe forward; front foot heel down, toe up). Shells now sit on their lane's centre line, where the dog's feet are, so they're flatter. Hearts are bones: a small bone in the shell heals a size, the big bone on Shrimpy's board heals fully.",
+      "path": "games/air-mail-delivery/",
+      "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
+      "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
+    },
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
@@ -10,16 +20,6 @@
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
-    },
-    {
-      "slug": "air-mail-delivery",
-      "title": "Air Mail Delivery",
-      "build": "e24b451-dirty",
-      "time": "2026-12-31T21:22:27.000Z",
-      "note": "The dog's looks: each size runs in 4 frames and jumps in its own pose (little: legs hanging, smallest: a leap); a heart now makes him flash bigger, as a hit makes him flash smaller. Try: get hit twice, jump at each size, then take the heart shell and Shrimpy's board heart.",
-      "path": "games/air-mail-delivery/",
-      "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
-      "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
     },
     {
       "slug": "kotachomp-vs",
