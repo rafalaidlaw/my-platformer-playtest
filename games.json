@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T13:04:34.000Z",
+  "updated": "2027-01-01T13:55:04.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "8a9fa5d",
-      "time": "2027-01-01T13:04:34.000Z",
-      "note": "The telescope scene's version 16: the broom baked in, the cross on the mountain, OUI. C'EST BON., WEEE! SAY BON BON!; the Hiker centred turning",
+      "build": "806dae4",
+      "time": "2027-01-01T13:55:04.000Z",
+      "note": "The telescope scene starts as Albie comes down the lawn to the witch, and ends back left of her; her broken broom baked into the island",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
