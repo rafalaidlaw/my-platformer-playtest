@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T03:15:08.000Z",
+  "updated": "2027-01-01T04:25:29.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "7a5dfcc",
-      "time": "2027-01-01T03:15:08.000Z",
-      "note": "The telescope witch on the island's point; no orphans on the island for now; World starts as the Hiker named Albie (no select or name screen); a fix for torn walk frames on busy passes",
+      "build": "d5f8585",
+      "time": "2027-01-01T04:25:29.000Z",
+      "note": "Albie without outlines: the Hiker you play is drawn from albie-24",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
