@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-02T13:49:58.000Z",
+  "updated": "2027-01-02T17:04:49.000Z",
   "games": [
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
       "build": "e24b451-dirty",
-      "time": "2027-01-02T13:49:58.000Z",
-      "note": "The dog's new run from the Kilboy run packet (v15): the big and little dog run in 8 of its 12 frames, contact and up held a step each, a step every 4 updates; the smallest gallops in all 8. Hit and heal flashes show each size's first run frame. Watch his feet on each lane, the flash as he's hit or takes a bone, and the pause's PAUSED letters (moved to new tiles).",
+      "time": "2027-01-02T17:04:49.000Z",
+      "note": "The dog's death: take a third hit (as the smallest dog). He should blink lit up, shrink to a dot, a little explosion goes off with the mine's sound, and 6 bones fly out in a circle, spinning, while everything else holds still; then the game over screen. Try dying on the ground, in a jump (his shadow should vanish too) and in the crab fight, and check Continue brings him back.",
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
