@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T18:49:38.000Z",
+  "updated": "2027-01-02T20:04:48.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
@@ -24,9 +24,9 @@
     {
       "slug": "kotachomp-vs",
       "title": "Kotachomp VS",
-      "build": "vs19",
-      "time": "2026-12-28T23:52:50.000Z",
-      "note": "The new title: two cats chasing each other round the VS",
+      "build": "vs20",
+      "time": "2027-01-02T20:04:48.000Z",
+      "note": "The new logo: a striped blue cat and an orange one going round the VS",
       "path": "games/kotachomp-vs/",
       "rom": "games/kotachomp-vs/rom/kotachomp-vs.nes",
       "source": "kotachomp-vs (jsnes)"
