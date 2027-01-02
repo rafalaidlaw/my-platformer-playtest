@@ -1,6 +1,16 @@
 {
-  "updated": "2027-01-02T18:01:55.000Z",
+  "updated": "2027-01-02T18:08:06.000Z",
   "games": [
+    {
+      "slug": "air-mail-delivery",
+      "title": "Air Mail Delivery",
+      "build": "e24b451-dirty",
+      "time": "2027-01-02T18:08:06.000Z",
+      "note": "Die in the submarine battle (or anywhere), press Start on the game over screen to Continue, then check A jumps and B shoots straight away. That's the fix: they did nothing after Continue. The death animation is unchanged.",
+      "path": "games/air-mail-delivery/",
+      "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
+      "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
+    },
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
@@ -10,16 +20,6 @@
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
-    },
-    {
-      "slug": "air-mail-delivery",
-      "title": "Air Mail Delivery",
-      "build": "e24b451-dirty",
-      "time": "2027-01-02T17:04:49.000Z",
-      "note": "The dog's death: take a third hit (as the smallest dog). He should blink lit up, shrink to a dot, a little explosion goes off with the mine's sound, and 6 bones fly out in a circle, spinning, while everything else holds still; then the game over screen. Try dying on the ground, in a jump (his shadow should vanish too) and in the crab fight, and check Continue brings him back.",
-      "path": "games/air-mail-delivery/",
-      "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
-      "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
     },
     {
       "slug": "kotachomp-vs",
