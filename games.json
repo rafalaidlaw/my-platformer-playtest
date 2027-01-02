@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T22:54:42.000Z",
+  "updated": "2027-01-02T03:41:27.000Z",
   "games": [
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
-      "build": "cbae4e0",
-      "time": "2027-01-01T22:54:42.000Z",
-      "note": "cbae4e0: pulpit steps, hidden behind the chapel, the witch's pocket watch, ORPHAN FUNERAL, the no-outline bell tower's visit 1 (Cutscenes: Tower: No Outline)",
+      "build": "e5fc722",
+      "time": "2027-01-02T03:41:27.000Z",
+      "note": "The opening without outlines, boards 1 to 4: Cutscenes, No Outline, Auction: No Outline",
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
