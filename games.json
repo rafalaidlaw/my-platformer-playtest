@@ -1,6 +1,16 @@
 {
-  "updated": "2027-01-02T03:41:27.000Z",
+  "updated": "2027-01-02T13:49:58.000Z",
   "games": [
+    {
+      "slug": "air-mail-delivery",
+      "title": "Air Mail Delivery",
+      "build": "e24b451-dirty",
+      "time": "2027-01-02T13:49:58.000Z",
+      "note": "The dog's new run from the Kilboy run packet (v15): the big and little dog run in 8 of its 12 frames, contact and up held a step each, a step every 4 updates; the smallest gallops in all 8. Hit and heal flashes show each size's first run frame. Watch his feet on each lane, the flash as he's hit or takes a bone, and the pause's PAUSED letters (moved to new tiles).",
+      "path": "games/air-mail-delivery/",
+      "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
+      "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
+    },
     {
       "slug": "orphan-funeral-episode-1",
       "title": "Orphan Funeral Episode 1",
@@ -10,16 +20,6 @@
       "path": "games/orphan-funeral-episode-1/",
       "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
       "source": "Orphan Funeral Episode 1.gbsproj"
-    },
-    {
-      "slug": "air-mail-delivery",
-      "title": "Air Mail Delivery",
-      "build": "e24b451-dirty",
-      "time": "2027-01-01T17:10:15.000Z",
-      "note": "The big dog's run has proper feet in its stride (back foot flat, toe forward; front foot heel down, toe up). Shells now sit on their lane's centre line, where the dog's feet are, so they're flatter. Hearts are bones: a small bone in the shell heals a size, the big bone on Shrimpy's board heals fully.",
-      "path": "games/air-mail-delivery/",
-      "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
-      "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
     },
     {
       "slug": "kotachomp-vs",
