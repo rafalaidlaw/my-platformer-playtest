@@ -1,6 +1,16 @@
 {
-  "updated": "2027-01-02T17:04:49.000Z",
+  "updated": "2027-01-02T18:01:55.000Z",
   "games": [
+    {
+      "slug": "orphan-funeral-episode-1",
+      "title": "Orphan Funeral Episode 1",
+      "build": "8c28e8e",
+      "time": "2027-01-02T18:01:55.000Z",
+      "note": "The fishing boat town, step 1: from the title, Cutscenes, the second page (No Outline), Boat Town. Walk the boardwalk and the docks; no one talks yet.",
+      "path": "games/orphan-funeral-episode-1/",
+      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
+      "source": "Orphan Funeral Episode 1.gbsproj"
+    },
     {
       "slug": "air-mail-delivery",
       "title": "Air Mail Delivery",
@@ -10,16 +20,6 @@
       "path": "games/air-mail-delivery/",
       "rom": "games/air-mail-delivery/rom/air-mail-delivery.gbc",
       "source": "RetroModDogg_Air-Mail-Delivery.gbsproj"
-    },
-    {
-      "slug": "orphan-funeral-episode-1",
-      "title": "Orphan Funeral Episode 1",
-      "build": "e5fc722",
-      "time": "2027-01-02T03:41:27.000Z",
-      "note": "The opening without outlines, boards 1 to 4: Cutscenes, No Outline, Auction: No Outline",
-      "path": "games/orphan-funeral-episode-1/",
-      "rom": "games/orphan-funeral-episode-1/rom/orphan-funeral-episode-1.gbc",
-      "source": "Orphan Funeral Episode 1.gbsproj"
     },
     {
       "slug": "kotachomp-vs",
